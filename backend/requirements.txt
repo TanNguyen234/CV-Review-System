@@ -11,7 +11,7 @@ langchain-huggingface
 huggingface-hub
 
 # PDF Processing
-pymupdf4llm
+pymupdf4llm==1.28.2
 
 # Search / RAG
 tavily-python
